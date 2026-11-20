@@ -6,6 +6,12 @@ The original Windower Balloon addon was created by Hando and modified by Kenshi,
 
 This Ashita v4 port was created by onimitch.
 
+## About this fork
+
+This is a fork of [onimitch/ffxi-balloon-ashitav4](https://github.com/onimitch/ffxi-balloon-ashitav4). It fixes intermittent crashes (`key_data` access violations) by guarding the addon's game-memory reads and keeping the cutscene dialog-step call out of JIT-compiled code. Version 4.3.2.1.
+
+> **AI disclosure:** The changes in this fork were written with AI assistance (Anthropic's Claude) at my direction. The original addon is the work of its authors, credited above.
+
 ![Example default](https://github.com/onimitch/ffxi-balloon-ashitav4/blob/main/Example-default.png "Example default")
 
 ## How to install:
